@@ -62,7 +62,7 @@
               fileset = lib.fileset.gitTracked ./.;
             };
             subPackages = [ "cmd/auditlog" ];
-            vendorHash = "sha256-YptC7mr8gbThbVJYt1JGGGyoAVHaNDM+V1qmKSXdEvo=";
+            vendorHash = "sha256-YLGIO+InzhfxojTnAfj1CD8KDxrdzu0oAkP/CGuYWFU=";
             meta = with lib; {
               description = "Audit logging CLI for Azure/go-workflow";
               homepage = "https://github.com/larsartmann/go-workflow-auditlog";
