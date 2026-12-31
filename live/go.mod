@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/Azure/go-workflow v0.1.13
 	github.com/cenkalti/backoff/v4 v4.3.0
-	github.com/larsartmann/go-output/daghtml v0.38.7
+	github.com/larsartmann/go-output/daghtml v0.39.1
 	github.com/larsartmann/go-sse v0.7.0
 	github.com/larsartmann/go-sse/ssetest v0.5.0
 	github.com/larsartmann/go-workflow-auditlog v0.13.0
